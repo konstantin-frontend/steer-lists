@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-28_02-00",
-  "generated_at": "2026-11-28T02:00:00Z",
+  "version": "2026-11-28_03-00",
+  "generated_at": "2026-11-28T03:00:00Z",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -10,7 +10,9 @@
       "count": 9,
       "default_on": false,
       "kind": "domains",
-      "description_ru": "Сервер Remote-SSH, обновления, маркетплейс и CDN расширений"
+      "description_ru": "Сервер Remote-SSH, обновления, маркетплейс и CDN расширений",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
     },
     {
       "id": "nvidia",
@@ -19,7 +21,9 @@
       "count": 6,
       "default_on": false,
       "kind": "domains",
-      "description_ru": "Model Providers: NVIDIA Build / NIM / NVCF"
+      "description_ru": "Model Providers: NVIDIA Build / NIM / NVCF",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
     },
     {
       "id": "tokenharbor",
@@ -28,7 +32,9 @@
       "count": 1,
       "default_on": false,
       "kind": "domains",
-      "description_ru": "Model Providers: Tokenharbor"
+      "description_ru": "Model Providers: Tokenharbor",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
     },
     {
       "id": "openrouter",
@@ -37,7 +43,9 @@
       "count": 1,
       "default_on": false,
       "kind": "domains",
-      "description_ru": "Model Providers: OpenRouter"
+      "description_ru": "Model Providers: OpenRouter",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
     },
     {
       "id": "numes",
@@ -46,7 +54,9 @@
       "count": 1,
       "default_on": false,
       "kind": "domains",
-      "description_ru": "Model Providers: Numes"
+      "description_ru": "Model Providers: Numes",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
     },
     {
       "id": "amd",
@@ -55,7 +65,9 @@
       "count": 1,
       "default_on": false,
       "kind": "domains",
-      "description_ru": "Model Providers: AMD (китайский домен)"
+      "description_ru": "Model Providers: AMD (китайский домен)",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
     },
     {
       "id": "deepai",
@@ -64,7 +76,9 @@
       "count": 1,
       "default_on": false,
       "kind": "domains",
-      "description_ru": "Model Providers: DeepAI"
+      "description_ru": "Model Providers: DeepAI",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
     },
     {
       "id": "modelscope",
@@ -73,7 +87,9 @@
       "count": 3,
       "default_on": false,
       "kind": "domains",
-      "description_ru": "Model Providers: ModelScope (API живёт на домене .cn)"
+      "description_ru": "Model Providers: ModelScope (API живёт на домене .cn)",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
     },
     {
       "id": "coarena",
@@ -82,7 +98,9 @@
       "count": 1,
       "default_on": false,
       "kind": "domains",
-      "description_ru": "Model Providers: Coarena"
+      "description_ru": "Model Providers: Coarena",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
     },
     {
       "id": "telegram",
@@ -91,7 +109,9 @@
       "count": 8,
       "default_on": false,
       "kind": "domains",
-      "description_ru": "Подсети Telegram: клиент, медиа, звонки"
+      "description_ru": "Подсети Telegram: клиент, медиа, звонки",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
     },
     {
       "id": "github",
@@ -100,7 +120,9 @@
       "count": 5,
       "default_on": false,
       "kind": "domains",
-      "description_ru": "Сайт, raw-файлы и API — часть расширений тянет их отсюда"
+      "description_ru": "Сайт, raw-файлы и API — часть расширений тянет их отсюда",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
     }
   ]
 }
