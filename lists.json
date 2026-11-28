@@ -1,0 +1,106 @@
+{
+  "version": "2026-11-28_02-00",
+  "generated_at": "2026-11-28T02:00:00Z",
+  "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
+  "domain_lists": [
+    {
+      "id": "vscode",
+      "name_ru": "VS Code",
+      "file": "vscode.lst",
+      "count": 9,
+      "default_on": false,
+      "kind": "domains",
+      "description_ru": "Сервер Remote-SSH, обновления, маркетплейс и CDN расширений"
+    },
+    {
+      "id": "nvidia",
+      "name_ru": "NVIDIA",
+      "file": "nvidia.lst",
+      "count": 6,
+      "default_on": false,
+      "kind": "domains",
+      "description_ru": "Model Providers: NVIDIA Build / NIM / NVCF"
+    },
+    {
+      "id": "tokenharbor",
+      "name_ru": "Tokenharbor",
+      "file": "tokenharbor.lst",
+      "count": 1,
+      "default_on": false,
+      "kind": "domains",
+      "description_ru": "Model Providers: Tokenharbor"
+    },
+    {
+      "id": "openrouter",
+      "name_ru": "OpenRouter",
+      "file": "openrouter.lst",
+      "count": 1,
+      "default_on": false,
+      "kind": "domains",
+      "description_ru": "Model Providers: OpenRouter"
+    },
+    {
+      "id": "numes",
+      "name_ru": "Numes",
+      "file": "numes.lst",
+      "count": 1,
+      "default_on": false,
+      "kind": "domains",
+      "description_ru": "Model Providers: Numes"
+    },
+    {
+      "id": "amd",
+      "name_ru": "AMD",
+      "file": "amd.lst",
+      "count": 1,
+      "default_on": false,
+      "kind": "domains",
+      "description_ru": "Model Providers: AMD (китайский домен)"
+    },
+    {
+      "id": "deepai",
+      "name_ru": "DeepAI",
+      "file": "deepai.lst",
+      "count": 1,
+      "default_on": false,
+      "kind": "domains",
+      "description_ru": "Model Providers: DeepAI"
+    },
+    {
+      "id": "modelscope",
+      "name_ru": "ModelScope",
+      "file": "modelscope.lst",
+      "count": 3,
+      "default_on": false,
+      "kind": "domains",
+      "description_ru": "Model Providers: ModelScope (API живёт на домене .cn)"
+    },
+    {
+      "id": "coarena",
+      "name_ru": "Coarena",
+      "file": "coarena.lst",
+      "count": 1,
+      "default_on": false,
+      "kind": "domains",
+      "description_ru": "Model Providers: Coarena"
+    },
+    {
+      "id": "telegram",
+      "name_ru": "Telegram (IP)",
+      "file": "telegram.lst",
+      "count": 8,
+      "default_on": false,
+      "kind": "domains",
+      "description_ru": "Подсети Telegram: клиент, медиа, звонки"
+    },
+    {
+      "id": "github",
+      "name_ru": "GitHub",
+      "file": "github.lst",
+      "count": 5,
+      "default_on": false,
+      "kind": "domains",
+      "description_ru": "Сайт, raw-файлы и API — часть расширений тянет их отсюда"
+    }
+  ]
+}

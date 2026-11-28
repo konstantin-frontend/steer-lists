@@ -1,0 +1,9 @@
+# name: GitHub
+# about: Сайт, raw-файлы и API — часть расширений тянет их отсюда
+# on: no
+
+github.com
+raw.githubusercontent.com
+objects.githubusercontent.com
+api.github.com
+codeload.github.com

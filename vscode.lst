@@ -1,0 +1,16 @@
+# name: VS Code
+# about: Сервер Remote-SSH, обновления, маркетплейс и CDN расширений
+# on: no
+#
+# Строка без звёздочки накрывает и поддомены (steer, RULE_NAMESPACE).
+# По желанию добавьте: go.microsoft.com, vscode.dev, default.exp-tas.com
+
+update.code.visualstudio.com
+vscode.download.prss.microsoft.com
+code.visualstudio.com
+vscode-cdn.net
+download.visualstudio.microsoft.com
+vscode-sync.trafficmanager.net
+marketplace.visualstudio.com
+gallery.vsassets.io
+gallerycdn.vsassets.io

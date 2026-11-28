@@ -1,0 +1,10 @@
+# name: NVIDIA
+# about: Model Providers: NVIDIA Build / NIM / NVCF
+# on: no
+
+build.nvidia.com
+integrate.api.nvidia.com
+api.nvcf.nvidia.com
+nvcf.nvidia.com
+login.nvidia.com
+docs.api.nvidia.com
