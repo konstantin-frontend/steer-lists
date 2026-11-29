@@ -1,5 +1,6 @@
 # name: DeepAI
 # about: Model Providers: DeepAI
-# on: no
+# on: yes
 
 deepai.org
+api.deepai.org
