@@ -1,0 +1,6 @@
+# name: OpenRouter (IP)
+# about: пул адресов для openrouter.lst, собран 2026-11-30
+# on: no
+
+104.18.2.115/32
+104.18.3.115/32

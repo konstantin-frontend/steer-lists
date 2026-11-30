@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-30_18-00",
-  "generated_at": "2026-11-30T18:00:00Z",
+  "version": "2026-11-30_23-40",
+  "generated_at": "2026-11-30T23:40:24Z",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -11,6 +11,17 @@
       "default_on": true,
       "kind": "domains",
       "description_ru": "Сервер Remote-SSH, обновления, маркетплейс и CDN расширений",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "vscode-ip",
+      "name_ru": "VS Code (IP)",
+      "file": "vscode.ips.lst",
+      "count": 6,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Сервер Remote-SSH, обновления, маркетплейс и CDN расширений — пул адресов как страховка доменам",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -26,6 +37,17 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "nvidia-ip",
+      "name_ru": "NVIDIA (IP)",
+      "file": "nvidia.ips.lst",
+      "count": 12,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Model Providers: NVIDIA Build / NIM / NVCF — пул адресов как страховка доменам",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "tokenharbor",
       "name_ru": "Tokenharbor",
       "file": "tokenharbor.lst",
@@ -33,6 +55,17 @@
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: Tokenharbor",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "tokenharbor-ip",
+      "name_ru": "Tokenharbor (IP)",
+      "file": "tokenharbor.ips.lst",
+      "count": 3,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Model Providers: Tokenharbor — пул адресов как страховка доменам",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -48,6 +81,17 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "openrouter-ip",
+      "name_ru": "OpenRouter (IP)",
+      "file": "openrouter.ips.lst",
+      "count": 2,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Model Providers: OpenRouter — пул адресов как страховка доменам",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "numes",
       "name_ru": "Numes",
       "file": "numes.lst",
@@ -55,6 +99,17 @@
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: Numes",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "numes-ip",
+      "name_ru": "Numes (IP)",
+      "file": "numes.ips.lst",
+      "count": 2,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Model Providers: Numes — пул адресов как страховка доменам",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -70,13 +125,35 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "amd-ip",
+      "name_ru": "AMD (IP)",
+      "file": "amd.ips.lst",
+      "count": 2,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Model Providers: AMD (китайский домен) — пул адресов как страховка доменам",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "deepai",
       "name_ru": "DeepAI",
       "file": "deepai.lst",
-      "count": 1,
+      "count": 2,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: DeepAI",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "deepai-ip",
+      "name_ru": "DeepAI (IP)",
+      "file": "deepai.ips.lst",
+      "count": 8,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Model Providers: DeepAI — пул адресов как страховка доменам",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -92,6 +169,17 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "modelscope-ip",
+      "name_ru": "ModelScope (IP)",
+      "file": "modelscope.ips.lst",
+      "count": 2,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Model Providers: ModelScope (API живёт на домене .cn) — пул адресов как страховка доменам",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "coarena",
       "name_ru": "Coarena",
       "file": "coarena.lst",
@@ -99,6 +187,17 @@
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: Coarena",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "coarena-ip",
+      "name_ru": "Coarena (IP)",
+      "file": "coarena.ips.lst",
+      "count": 4,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Model Providers: Coarena — пул адресов как страховка доменам",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -125,6 +224,17 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "nousresearch-ip",
+      "name_ru": "NousResearch (IP)",
+      "file": "nousresearch.ips.lst",
+      "count": 2,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Model Providers: NousResearch — пул адресов как страховка доменам",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "pypi",
       "name_ru": "PyPI",
       "file": "pypi.lst",
@@ -132,6 +242,17 @@
       "default_on": true,
       "kind": "domains",
       "description_ru": "Python Package Index и хостинг файлов",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "pypi-ip",
+      "name_ru": "PyPI (IP)",
+      "file": "pypi.ips.lst",
+      "count": 4,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Python Package Index и хостинг файлов — пул адресов как страховка доменам",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -147,6 +268,17 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "github-ip",
+      "name_ru": "GitHub (IP)",
+      "file": "github.ips.lst",
+      "count": 1,
+      "default_on": false,
+      "kind": "subnets",
+      "description_ru": "Сайт, raw-файлы и API — часть расширений тянет их отсюда — пул адресов как страховка доменам",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "kilo",
       "name_ru": "Kilo",
       "file": "kilo.lst",
@@ -154,6 +286,17 @@
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: Kilo Code / Kilo Gateway",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "kilo-ip",
+      "name_ru": "Kilo (IP)",
+      "file": "kilo.ips.lst",
+      "count": 1,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Model Providers: Kilo Code / Kilo Gateway — пул адресов как страховка доменам",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -169,6 +312,17 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "alicdn-ip",
+      "name_ru": "Alicdn (IP)",
+      "file": "alicdn.ips.lst",
+      "count": 2,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Aliexpress CDN — пул адресов как страховка доменам",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "googleads",
       "name_ru": "Googleads",
       "file": "googleads.lst",
@@ -176,6 +330,17 @@
       "default_on": true,
       "kind": "domains",
       "description_ru": "Google Ads Doubleclick",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "googleads-ip",
+      "name_ru": "Googleads (IP)",
+      "file": "googleads.ips.lst",
+      "count": 1,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "Google Ads Doubleclick — пул адресов как страховка доменам",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     }
