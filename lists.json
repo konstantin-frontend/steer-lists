@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-29_12-00",
-  "generated_at": "2026-11-29T12:00:00Z",
+  "version": "2026-11-30_18-00",
+  "generated_at": "2026-11-30T18:00:00Z",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -108,7 +108,7 @@
       "file": "telegram.lst",
       "count": 8,
       "default_on": true,
-      "kind": "domains",
+      "kind": "subnets",
       "description_ru": "Подсети Telegram: клиент, медиа, звонки",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
