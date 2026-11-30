@@ -146,5 +146,16 @@
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     }
+    {
+      "id": "kilo",
+      "name_ru": "Kilo",
+      "file": "kilo.lst",
+      "count": 2,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Model Providers: Kilo Code / Kilo Gateway",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
   ]
 }
