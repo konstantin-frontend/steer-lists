@@ -145,7 +145,7 @@
       "description_ru": "Сайт, raw-файлы и API — часть расширений тянет их отсюда",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
-    }
+    },
     {
       "id": "kilo",
       "name_ru": "Kilo",
@@ -178,6 +178,6 @@
       "description_ru": "Google Ads Doubleclick",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
-    },
+    }
   ]
 }
