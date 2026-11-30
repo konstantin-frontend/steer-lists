@@ -157,5 +157,27 @@
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
+    {
+      "id": "alicdn",
+      "name_ru": "Alicdn",
+      "file": "alicdn.lst",
+      "count": 1,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Aliexpress CDN",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "googleads",
+      "name_ru": "Googleads",
+      "file": "googleads.lst",
+      "count": 1,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Google Ads Doubleclick",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
   ]
 }
