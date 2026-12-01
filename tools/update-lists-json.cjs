@@ -1,5 +1,6 @@
-// Дополняет lists.json записями пулов адресов (<сервис>.ips.lst, kind: subnets),
-// пересчитывает count у доменных списков и обновляет version/generated_at.
+// Собирает lists.json из файлов списков: убирает дубли, пересчитывает count,
+// добавляет пул (<сервис>-ip) рядом с каждым доменным списком, ставит все на
+// "включено по умолчанию" кроме GitHub и сортирует по алфавиту названий.
 // usage: node update-lists-json.cjs <каталог steer-lists>
 const fs = require('fs');
 const path = require('path');
@@ -23,42 +24,62 @@ function countLines(file) {
     .filter((l) => l && !l.startsWith('#')).length;
 }
 
+// 1. Убрать дубли по id, сохранив первую запись (у неё исходные name_ru/description_ru).
+const base = [];
+const seen = new Set();
+for (const entry of doc.domain_lists) {
+  if (seen.has(entry.id)) continue;
+  seen.add(entry.id);
+  base.push(entry);
+}
+
+// 2. Доменные списки + их пулы.
 const out = [];
 let added = 0;
-let fixed = 0;
-for (const entry of doc.domain_lists) {
-  entry.count = countLines(path.join(dir, entry.file));
-  fixed++;
-  out.push(entry);
+for (const entry of base) {
   if (entry.kind !== 'domains') continue;
+  entry.count = countLines(path.join(dir, entry.file));
+  out.push(entry);
+
   const ipsFile = entry.file.replace(/\.lst$/, '.ips.lst');
   const count = countLines(path.join(dir, ipsFile));
   if (count === 0) continue;
-  if (out.some((e) => e.id === entry.id + '-ip')) continue;
+  const ipsId = entry.id + '-ip';
+  const existing = base.find((e) => e.id === ipsId);
   out.push({
-    id: entry.id + '-ip',
-    name_ru: entry.name_ru + ' (IP)',
+    id: ipsId,
+    name_ru: (existing && existing.name_ru) || entry.name_ru + ' (IP)',
     file: ipsFile,
     count,
-    default_on: entry.default_on,
+    default_on: true,
     kind: 'subnets',
-    description_ru: entry.description_ru + ' — пул адресов как страховка доменам',
+    description_ru: entry.description_ru + ' — пул адресов, только пополняется',
     source: entry.source,
     source_name: entry.source_name,
   });
   added++;
 }
 
-doc.domain_lists = out;
-// Все списки включены по умолчанию, кроме GitHub (слово владельца 01.12.2026),
-// а порядок — по алфавиту названий: пул идёт сразу за своим сервисом.
+// 3. Списки без доменов (например Telegram) переносятся как есть — кроме пулов,
+// которые уже собраны на шаге 2 (иначе получаются дубли по id).
+for (const entry of base) {
+  if (entry.kind === 'domains') continue;
+  if (out.some((e) => e.id === entry.id)) continue;
+  entry.count = countLines(path.join(dir, entry.file));
+  out.push(entry);
+}
+
+// 4. Все включены, кроме GitHub; порядок — по алфавиту названий.
 for (const e of out) e.default_on = /^github/i.test(e.id) ? false : true;
 out.sort((a, b) => a.name_ru.localeCompare(b.name_ru, 'ru'));
+
+doc.domain_lists = out;
 const now = new Date();
 doc.version = now.toISOString().slice(0, 16).replace('T', '_').replace(':', '-');
 doc.generated_at = now.toISOString().replace(/\.\d{3}Z$/, 'Z');
 fs.writeFileSync(jsonPath, JSON.stringify(doc, null, 2) + '\n', 'utf8');
 
-console.log('записей было ' + (out.length - added) + ', стало ' + out.length + ' (добавлено пулов: ' + added + ')');
-console.log('version: ' + doc.version);
-for (const e of out) console.log(String(e.count).padStart(4) + '  ' + e.kind.padEnd(8) + e.id.padEnd(20) + e.file);
+console.log('записей: ' + out.length + ' (пулов: ' + added + '), version: ' + doc.version);
+for (const e of out) {
+  console.log(String(e.count).padStart(4) + '  ' + e.kind.padEnd(8) + (e.default_on ? 'on  ' : 'off ') + e.id.padEnd(20) + e.file);
+}
