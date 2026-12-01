@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-01_07-41",
-  "generated_at": "2026-12-01T07:41:24+03:00",
+  "version": "2026-12-01_07-54",
+  "generated_at": "2026-12-01T07:54:10+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -71,7 +71,7 @@
       "id": "cloudflare-ip",
       "name_ru": "Cloudflare (IP)",
       "file": "cloudflare.ips.lst",
-      "count": 15,
+      "count": 17,
       "default_on": true,
       "kind": "subnets",
       "description_ru": "Cloudflare — все диапазоны сервиса, идут через туннель — пул адресов, только пополняется",
