@@ -73,6 +73,16 @@ for (const entry of base) {
 for (const e of out) e.default_on = /^github/i.test(e.id) ? false : true;
 out.sort((a, b) => a.name_ru.localeCompare(b.name_ru, 'ru'));
 
+// 5. Пары сервис + пул IP: в базовую запись пишем same_as_ip (массив из id пула).
+// steering-парсер в steer1.sh берёт same_as_ip[0] и склеивает плитки.
+const byId = new Map(out.map((e) => [e.id, e]));
+for (const e of out) {
+  const ipMatch = /^(.+)-ip$/.exec(e.id);
+  if (!ipMatch) continue;
+  const base = byId.get(ipMatch[1]);
+  if (base) base.same_as_ip = [e.id];
+}
+
 doc.domain_lists = out;
 const now = new Date();
 // Время — московское (UTC+3, без перехода на летнее), как в остальных наших документах.
