@@ -65,11 +65,21 @@ for (const file of files) {
       failed.push(host);
     }
   }
+  const base = file.replace(/\.lst$/, '');
+  // Ручные пины: адреса, которые нужны в маршруте всегда, даже если DNS их
+  // сейчас не отдаёт (api.deepai.org отвечает разным наборам в зависимости от пути).
+  const manualFile = path.join(dir, base + '.manual.lst');
+  if (fs.existsSync(manualFile)) {
+    for (const ln of fs.readFileSync(manualFile, 'utf8').split(/\r?\n/)) {
+      const v = ln.trim();
+      if (!v || v.startsWith('#')) continue;
+      ips.add(v.includes('/') ? v : v + '/32');
+    }
+  }
   if (ips.size === 0) {
     report.push({ file, skip: 'ничего не разрешилось', failed: failed.length });
     continue;
   }
-  const base = file.replace(/\.lst$/, '');
   const outFile = path.join(dir, base + '.ips.lst');
   const body = [
     '# name: ' + (meta.name || base) + ' (IP)',
