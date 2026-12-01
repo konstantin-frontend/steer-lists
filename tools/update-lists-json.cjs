@@ -50,6 +50,10 @@ for (const entry of doc.domain_lists) {
 }
 
 doc.domain_lists = out;
+// Все списки включены по умолчанию, кроме GitHub (слово владельца 01.12.2026),
+// а порядок — по алфавиту названий: пул идёт сразу за своим сервисом.
+for (const e of out) e.default_on = /^github/i.test(e.id) ? false : true;
+out.sort((a, b) => a.name_ru.localeCompare(b.name_ru, 'ru'));
 const now = new Date();
 doc.version = now.toISOString().slice(0, 16).replace('T', '_').replace(':', '-');
 doc.generated_at = now.toISOString().replace(/\.\d{3}Z$/, 'Z');

@@ -81,6 +81,16 @@ for (const file of files) {
     continue;
   }
   const outFile = path.join(dir, base + '.ips.lst');
+  // Пул только растёт (слово владельца 01.12.2026): адреса из прошлого прогона остаются
+  // навсегда, даже если DNS их больше не отдаёт. Лишний адрес в туннеле безвреден,
+  // а пропавший — это снова прямое соединение и гео-блок.
+  if (fs.existsSync(outFile)) {
+    for (const ln of fs.readFileSync(outFile, 'utf8').split(/\r?\n/)) {
+      const v = ln.trim();
+      if (!v || v.startsWith('#')) continue;
+      ips.add(v);
+    }
+  }
   const body = [
     '# name: ' + (meta.name || base) + ' (IP)',
     '# about: пул адресов для ' + file + ', собран ' + new Date().toISOString().slice(0, 10),
