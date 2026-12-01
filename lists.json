@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-01_00-43",
-  "generated_at": "2026-12-01T00:43:23Z",
+  "version": "2026-12-01_03-57",
+  "generated_at": "2026-12-01T03:57:42+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -128,7 +128,7 @@
       "id": "googleads-ip",
       "name_ru": "Googleads (IP)",
       "file": "googleads.ips.lst",
-      "count": 2,
+      "count": 3,
       "default_on": true,
       "kind": "subnets",
       "description_ru": "Google Ads Doubleclick — пул адресов, только пополняется",
@@ -194,7 +194,7 @@
       "id": "nousresearch-ip",
       "name_ru": "NousResearch (IP)",
       "file": "nousresearch.ips.lst",
-      "count": 2,
+      "count": 4,
       "default_on": true,
       "kind": "subnets",
       "description_ru": "Model Providers: NousResearch — пул адресов, только пополняется",
@@ -238,7 +238,7 @@
       "id": "nvidia-ip",
       "name_ru": "NVIDIA (IP)",
       "file": "nvidia.ips.lst",
-      "count": 17,
+      "count": 19,
       "default_on": true,
       "kind": "subnets",
       "description_ru": "Model Providers: NVIDIA Build / NIM / NVCF — пул адресов, только пополняется",

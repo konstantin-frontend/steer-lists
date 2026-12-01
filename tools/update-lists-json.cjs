@@ -75,8 +75,10 @@ out.sort((a, b) => a.name_ru.localeCompare(b.name_ru, 'ru'));
 
 doc.domain_lists = out;
 const now = new Date();
-doc.version = now.toISOString().slice(0, 16).replace('T', '_').replace(':', '-');
-doc.generated_at = now.toISOString().replace(/\.\d{3}Z$/, 'Z');
+// Время — московское (UTC+3, без перехода на летнее), как в остальных наших документах.
+const msk = new Date(now.getTime() + 3 * 3600 * 1000).toISOString();
+doc.version = msk.slice(0, 16).replace('T', '_').replace(':', '-');
+doc.generated_at = msk.slice(0, 19) + '+03:00';
 fs.writeFileSync(jsonPath, JSON.stringify(doc, null, 2) + '\n', 'utf8');
 
 console.log('записей: ' + out.length + ' (пулов: ' + added + '), version: ' + doc.version);
