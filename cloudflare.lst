@@ -1,0 +1,5 @@
+# name: Cloudflare
+# about: Cloudflare — все диапазоны сервиса, идут через туннель
+# on: yes
+
+cloudflare.com
