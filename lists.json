@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-01_08-02",
-  "generated_at": "2026-12-01T08:02:37+03:00",
+  "version": "2026-12-02_05-31",
+  "generated_at": "2026-12-02T05:31:24+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -411,6 +411,31 @@
       "default_on": true,
       "kind": "subnets",
       "description_ru": "Сервер Remote-SSH, обновления, маркетплейс и CDN расширений — пул адресов, только пополняется",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "youtube",
+      "name_ru": "YouTube",
+      "file": "youtube.lst",
+      "count": 12,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "YouTube — видео, плеер, миниатюры, API — через туннель",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists",
+      "same_as_ip": [
+        "youtube-ip"
+      ]
+    },
+    {
+      "id": "youtube-ip",
+      "name_ru": "YouTube (IP)",
+      "file": "youtube.ips.lst",
+      "count": 53,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "YouTube — видео, плеер, миниатюры, API — через туннель — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     }

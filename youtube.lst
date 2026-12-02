@@ -1,0 +1,18 @@
+# name: YouTube
+# about: YouTube — видео, плеер, миниатюры, API — через туннель
+# on: yes
+
+googlevideo.com
+redirector.googlevideo.com
+youtube.com
+www.youtube.com
+m.youtube.com
+youtu.be
+i.ytimg.com
+s.ytimg.com
+yt3.ggpht.com
+ytstatic.l.google.com
+youtubei.googleapis.com
+www.youtube-nocookie.com
+
+# ytimg.com — не разрешается в IPv4 (ENODATA), адрес не добавлен
