@@ -1,0 +1,36 @@
+# name: Google AI
+# about: Google AI — Gemini, AI Studio, NotebookLM, Antigravity, Gemini API — через туннель
+# on: yes
+
+# Веб-продукты
+gemini.google.com
+gemini.google
+aistudio.google.com
+ai.google
+ai.google.dev
+deepmind.google
+notebooklm.google.com
+labs.google
+jules.google.com
+stitch.withgoogle.com
+makersuite.google.com
+codeassist.google.com
+
+# Antigravity: сайт, приложение и языковой сервер
+antigravity.google
+antigravity.google.com
+antigravity.googleapis.com
+antigravity-pa.googleapis.com
+cloudcode-pa.googleapis.com
+daily-cloudcode-pa.googleapis.com
+aisandbox-pa.googleapis.com
+
+# API Gemini и Vertex
+generativelanguage.googleapis.com
+aiplatform.googleapis.com
+alkalimakersuite-pa.clients6.google.com
+alkali-attachments-pa.googleapis.com
+geminiapi-pa.googleapis.com
+robinfrontend-pa.googleapis.com
+discoveryengine.googleapis.com
+businessaicode.googleapis.com
