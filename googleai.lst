@@ -25,8 +25,21 @@ cloudcode-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
 aisandbox-pa.googleapis.com
 
+# Вход в Google и согласия: без них логин Antigravity уходит мимо туннеля
+# с российского IP, и бэкенд видит RU (проверено 04.12.2026 на живом логине).
+accounts.google.com
+myaccount.google.com
+oauth2.googleapis.com
+consent.google.com
+people.googleapis.com
+www.googleapis.com
+ssl.gstatic.com
+www.gstatic.com
+
 # API Gemini и Vertex
 generativelanguage.googleapis.com
+aicode.googleapis.com
+agentaicode.googleapis.com
 aiplatform.googleapis.com
 alkalimakersuite-pa.clients6.google.com
 alkali-attachments-pa.googleapis.com

@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04_01-24",
-  "generated_at": "2026-12-04T01:24:46+03:00",
+  "version": "2026-12-04_02-35",
+  "generated_at": "2026-12-04T02:35:43+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -157,7 +157,7 @@
       "id": "googleai",
       "name_ru": "Google AI",
       "file": "googleai.lst",
-      "count": 27,
+      "count": 37,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Google AI — Gemini, AI Studio, NotebookLM, Antigravity, Gemini API — через туннель",
@@ -171,7 +171,7 @@
       "id": "googleai-ip",
       "name_ru": "Google AI (IP)",
       "file": "googleai.ips.lst",
-      "count": 46,
+      "count": 54,
       "default_on": true,
       "kind": "subnets",
       "description_ru": "Google AI — Gemini, AI Studio, NotebookLM, Antigravity, Gemini API — через туннель — пул адресов, только пополняется",
