@@ -1,0 +1,24 @@
+# name: Google Web
+# about: Поиск Google и его подресурсы — через туннель, чтобы выдача не ждала медленные хосты
+# on: yes
+
+# Сам поиск и вход в него
+google.com
+www.google.com
+www.google.ru
+google.ru
+
+# Подресурсы выдачи: без них страница ждёт самый медленный хост
+apis.google.com
+ogs.google.com
+clients6.google.com
+consent.google.com
+lh3.googleusercontent.com
+fonts.gstatic.com
+play.google.com
+www.gstatic.com
+ssl.gstatic.com
+
+# Аккаунт и служебное
+accounts.google.com
+myaccount.google.com
