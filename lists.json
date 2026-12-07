@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-04_03-48",
-  "generated_at": "2026-12-04T03:48:53+03:00",
+  "version": "2026-12-07_04-15",
+  "generated_at": "2026-12-07T04:15:50+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -204,31 +204,6 @@
       "source_name": "Steer Lists"
     },
     {
-      "id": "huawei",
-      "name_ru": "Huawei",
-      "file": "huawei.lst",
-      "count": 5,
-      "default_on": true,
-      "kind": "domains",
-      "description_ru": "HUAWEI PC Manager — серверы обновлений, справки и загрузки драйверов — через туннель",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "huawei-ip"
-      ]
-    },
-    {
-      "id": "huawei-ip",
-      "name_ru": "Huawei (IP)",
-      "file": "huawei.ips.lst",
-      "count": 11,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "HUAWEI PC Manager — серверы обновлений, справки и загрузки драйверов — через туннель — пул адресов, только пополняется",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists"
-    },
-    {
       "id": "googleads",
       "name_ru": "Googleads",
       "file": "googleads.lst",
@@ -250,6 +225,31 @@
       "default_on": true,
       "kind": "subnets",
       "description_ru": "Google Ads Doubleclick — пул адресов, только пополняется",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "huawei",
+      "name_ru": "Huawei",
+      "file": "huawei.lst",
+      "count": 5,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "HUAWEI PC Manager — серверы обновлений, справки и загрузки драйверов — через туннель",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists",
+      "same_as_ip": [
+        "huawei-ip"
+      ]
+    },
+    {
+      "id": "huawei-ip",
+      "name_ru": "Huawei (IP)",
+      "file": "huawei.ips.lst",
+      "count": 11,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "HUAWEI PC Manager — серверы обновлений, справки и загрузки драйверов — через туннель — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
