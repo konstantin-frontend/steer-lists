@@ -204,6 +204,31 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "huawei",
+      "name_ru": "Huawei",
+      "file": "huawei.lst",
+      "count": 5,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "HUAWEI PC Manager — серверы обновлений, справки и загрузки драйверов — через туннель",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists",
+      "same_as_ip": [
+        "huawei-ip"
+      ]
+    },
+    {
+      "id": "huawei-ip",
+      "name_ru": "Huawei (IP)",
+      "file": "huawei.ips.lst",
+      "count": 11,
+      "default_on": true,
+      "kind": "subnets",
+      "description_ru": "HUAWEI PC Manager — серверы обновлений, справки и загрузки драйверов — через туннель — пул адресов, только пополняется",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "googleads",
       "name_ru": "Googleads",
       "file": "googleads.lst",
