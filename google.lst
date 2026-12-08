@@ -11,10 +11,12 @@
 
 google.com
 google.ru
+google.co.uk
 googleapis.com
 gstatic.com
 googleusercontent.com
 googlevideo.com
+youtube.com
 ggpht.com
 ytimg.com
 youtube-nocookie.com
@@ -33,6 +35,7 @@ blogspot.com
 blogger.com
 withgoogle.com
 android.com
+crashlytics.com
 ai.google
 deepmind.google
 gemini.google
@@ -84,6 +87,7 @@ redirector.gvt1.com
 142.251.13.155/32
 142.251.13.156/32
 142.251.13.157/32
+142.251.13.94/32
 142.251.13.99/32
 142.251.14.103/32
 142.251.14.104/32
@@ -126,6 +130,7 @@ redirector.gvt1.com
 192.178.41.6/32
 216.239.32.21/32
 216.239.32.27/32
+216.239.32.29/32
 216.239.32.61/32
 216.239.34.21/32
 216.239.36.21/32

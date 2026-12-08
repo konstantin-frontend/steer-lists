@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-08_19-07",
-  "generated_at": "2026-12-08T19:07:54+03:00",
+  "version": "2026-12-08_19-09",
+  "generated_at": "2026-12-08T19:09:26+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -62,7 +62,7 @@
       "id": "cursor",
       "name_ru": "Cursor",
       "file": "cursor.lst",
-      "count": 18,
+      "count": 20,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Редактор Cursor (Vercel) и его API",
@@ -117,7 +117,7 @@
       "id": "google",
       "name_ru": "Google",
       "file": "google.lst",
-      "count": 128,
+      "count": 133,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Всё Google: поиск, аккаунт, почта, диск, Play, YouTube, карты, Cloud и CDN",
