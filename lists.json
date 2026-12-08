@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-07_04-15",
-  "generated_at": "2026-12-07T04:15:50+03:00",
+  "version": "2026-12-08_05-36",
+  "generated_at": "2026-12-08T05:36:24+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -50,6 +50,17 @@
       "default_on": true,
       "kind": "subnets",
       "description_ru": "Model Providers: AMD (китайский домен) — пул адресов, только пополняется",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "claude",
+      "name_ru": "Claude (Anthropic)",
+      "file": "claude.lst",
+      "count": 12,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Anthropic Claude: чат, API и рабочие поверхности",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -104,6 +115,28 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "cursor",
+      "name_ru": "Cursor",
+      "file": "cursor.lst",
+      "count": 6,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Редактор Cursor (Vercel) и его API",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "data4",
+      "name_ru": "Data4",
+      "file": "data4.lst",
+      "count": 4,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Провайдер Data4 (CloudFront)",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "deepai",
       "name_ru": "DeepAI",
       "file": "deepai.lst",
@@ -125,6 +158,17 @@
       "default_on": true,
       "kind": "subnets",
       "description_ru": "Model Providers: DeepAI — пул адресов, только пополняется",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "fireworks",
+      "name_ru": "Fireworks AI",
+      "file": "fireworks.lst",
+      "count": 4,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Инференс-платформа Fireworks (Google Cloud)",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -254,6 +298,17 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "huggingface",
+      "name_ru": "HuggingFace",
+      "file": "huggingface.lst",
+      "count": 7,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Модели, датасеты и инференс на AWS",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "kilo",
       "name_ru": "Kilo",
       "file": "kilo.lst",
@@ -279,6 +334,17 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "kiro",
+      "name_ru": "Kiro (AWS)",
+      "file": "kiro.lst",
+      "count": 4,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Агентный редактор Kiro",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "modelscope",
       "name_ru": "ModelScope",
       "file": "modelscope.lst",
@@ -300,6 +366,17 @@
       "default_on": true,
       "kind": "subnets",
       "description_ru": "Model Providers: ModelScope (API живёт на домене .cn) — пул адресов, только пополняется",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "moonshot",
+      "name_ru": "Moonshot (Kimi)",
+      "file": "moonshot.lst",
+      "count": 6,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Kimi и API Moonshot",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -357,7 +434,7 @@
       "id": "nvidia",
       "name_ru": "NVIDIA",
       "file": "nvidia.lst",
-      "count": 6,
+      "count": 7,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: NVIDIA Build / NIM / NVCF",
@@ -479,6 +556,28 @@
       "source_name": "Steer Lists"
     },
     {
+      "id": "qwen",
+      "name_ru": "Qwen (Alibaba)",
+      "file": "qwen.lst",
+      "count": 5,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Qwen Chat и DashScope",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "sambanova",
+      "name_ru": "SambaNova",
+      "file": "sambanova.lst",
+      "count": 4,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "SambaNova Cloud API (AWS)",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
       "id": "telegram",
       "name_ru": "Telegram (IP)",
       "file": "telegram.lst",
@@ -511,6 +610,28 @@
       "default_on": true,
       "kind": "subnets",
       "description_ru": "Model Providers: Tokenharbor — пул адресов, только пополняется",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "tokenrouter",
+      "name_ru": "TokenRouter",
+      "file": "tokenrouter.lst",
+      "count": 4,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "TokenRouter: шлюз к моделям",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "verboo",
+      "name_ru": "Verboo",
+      "file": "verboo.lst",
+      "count": 4,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Verboo: код-агент и API",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -561,6 +682,17 @@
       "default_on": true,
       "kind": "subnets",
       "description_ru": "YouTube — видео, плеер, миниатюры, API — через туннель — пул адресов, только пополняется",
+      "source": "konstantin-frontend/steer-lists",
+      "source_name": "Steer Lists"
+    },
+    {
+      "id": "zai",
+      "name_ru": "Z.AI (GLM)",
+      "file": "zai.lst",
+      "count": 7,
+      "default_on": true,
+      "kind": "domains",
+      "description_ru": "Zhipu GLM: чат z.ai и API bigmodel",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     }

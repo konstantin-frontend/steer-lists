@@ -1,0 +1,11 @@
+# name: HuggingFace
+# about: Модели, датасеты и инференс на AWS
+# on: no
+
+huggingface.co
+www.huggingface.co
+hf.co
+cdn-lfs.huggingface.co
+cdn-lfs.hf.co
+api-inference.huggingface.co
+huggingface.com
