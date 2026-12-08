@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-08_06-11",
-  "generated_at": "2026-12-08T06:11:59+03:00",
+  "version": "2026-12-08_06-20",
+  "generated_at": "2026-12-08T06:20:42+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -107,7 +107,7 @@
       "name_ru": "GitHub",
       "file": "github.lst",
       "count": 4,
-      "default_on": false,
+      "default_on": true,
       "kind": "domains",
       "description_ru": "Сайт, raw-файлы и API — часть расширений тянет их отсюда",
       "source": "konstantin-frontend/steer-lists",

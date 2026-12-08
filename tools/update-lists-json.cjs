@@ -70,7 +70,7 @@ for (const entry of base) {
 }
 
 // 4. Все включены, кроме GitHub; порядок — по алфавиту названий.
-for (const e of out) e.default_on = /^github/i.test(e.id) ? false : true;
+for (const e of out) e.default_on = true; // слово владельца 08.12.2026: включены все плитки
 out.sort((a, b) => a.name_ru.localeCompare(b.name_ru, 'ru'));
 
 // 5. Пары сервис + пул IP: в базовую запись пишем same_as_ip (массив из id пула).
