@@ -1,8 +1,12 @@
 # name: Google AI
 # about: Google AI — Gemini, AI Studio, NotebookLM, Antigravity, Gemini API — через туннель; домены и подсети в одном списке (subnets)
 # on: yes
-
 # Веб-продукты
+# Antigravity: сайт, приложение и языковой сервер
+# Вход в Google и согласия: без них логин Antigravity уходит мимо туннеля
+# с российского IP, и бэкенд видит RU (проверено 04.12.2026 на живом логине).
+# API Gemini и Vertex
+
 gemini.google.com
 gemini.google
 aistudio.google.com
@@ -15,8 +19,6 @@ jules.google.com
 stitch.withgoogle.com
 makersuite.google.com
 codeassist.google.com
-
-# Antigravity: сайт, приложение и языковой сервер
 antigravity.google
 antigravity.google.com
 antigravity.googleapis.com
@@ -24,9 +26,6 @@ antigravity-pa.googleapis.com
 cloudcode-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
 aisandbox-pa.googleapis.com
-
-# Вход в Google и согласия: без них логин Antigravity уходит мимо туннеля
-# с российского IP, и бэкенд видит RU (проверено 04.12.2026 на живом логине).
 accounts.google.com
 myaccount.google.com
 oauth2.googleapis.com
@@ -35,8 +34,6 @@ people.googleapis.com
 www.googleapis.com
 ssl.gstatic.com
 www.gstatic.com
-
-# API Gemini и Vertex
 generativelanguage.googleapis.com
 aicode.googleapis.com
 agentaicode.googleapis.com

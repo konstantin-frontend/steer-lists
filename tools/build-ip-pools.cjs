@@ -1,5 +1,8 @@
 // Резолвит домены из списков steer в пул адресов и пишет рядом <имя>.ips.lst.
-// Списки с kind: subnets (готовые подсети, как Telegram) не трогает.
+// Списки с пометкой subnets в строке about (смешанные: домены и подсети в одном файле)
+// не пропускает, а дополняет на месте — новые адреса дописываются в тот же .lst, поэтому
+// парная плитка «сервис + (IP)» для них не создаётся (слово владельца 08.12.2026).
+// Списки, где одни адреса и нет доменов (например Telegram), не трогает.
 // usage: node build-ip-pools.cjs <каталог со списками>
 const fs = require('fs');
 const path = require('path');
@@ -47,10 +50,9 @@ const report = [];
 
 for (const file of files) {
   const { meta, entries } = parseList(path.join(dir, file));
-  if (/subnets/i.test(meta.about) || entries.every(isAddress)) {
-    report.push({ file, skip: 'уже подсети' });
-    continue;
-  }
+  // marked — смешанный список: адреса живут в том же файле, парную плитку не делаем.
+  const marked = /subnets/i.test(meta.about);
+  const onlyAddresses = entries.every(isAddress);
   const ips = new Set();
   const failed = [];
   for (const host of entries) {
@@ -58,6 +60,7 @@ for (const file of files) {
       ips.add(host);
       continue;
     }
+    if (onlyAddresses) continue;
     try {
       const rows = await dns.resolve4(host, { ttl: true });
       for (const r of rows) ips.add(r.address + '/32');
@@ -80,6 +83,23 @@ for (const file of files) {
     report.push({ file, skip: 'ничего не разрешилось', failed: failed.length });
     continue;
   }
+  if (onlyAddresses) {
+    report.push({ file, skip: 'уже подсети' });
+    continue;
+  }
+  if (marked) {
+    // Смешанный список: адреса дописываем в тот же файл, <имя>.ips.lst не создаём.
+    const domains = entries.filter((e) => !isAddress(e));
+    const head = fs.readFileSync(path.join(dir, file), 'utf8').split(/\r?\n/).filter((l) => l.trim().startsWith('#'));
+    const before = new Set(entries);
+    const addrs = [...ips].sort();
+    const added = addrs.filter((a) => !before.has(a)).length;
+    const body = [...head, '', ...domains, '', ...addrs, ''].join('\n');
+    fs.writeFileSync(path.join(dir, file), body, 'utf8');
+    report.push({ file, inline: true, ips: addrs.length, added, failed: failed.length });
+    continue;
+  }
+
   const outFile = path.join(dir, base + '.ips.lst');
   // Пул только растёт (слово владельца 01.12.2026): адреса из прошлого прогона остаются
   // навсегда, даже если DNS их больше не отдаёт. Лишний адрес в туннеле безвреден,
@@ -107,6 +127,8 @@ console.log('файл'.padEnd(20) + 'адресов  не разрешилось
 for (const r of report) {
   if (r.skip) {
     console.log(r.file.padEnd(20) + '-'.padStart(7) + '-'.padStart(16) + '  ' + r.skip);
+  } else if (r.inline) {
+    console.log(r.file.padEnd(20) + String(r.ips).padStart(7) + String(r.failed).padStart(16) + '  в тот же файл (+' + r.added + ')');
   } else {
     console.log(r.file.padEnd(20) + String(r.ips).padStart(7) + String(r.failed).padStart(16) + '  ' + r.out);
   }

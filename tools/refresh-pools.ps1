@@ -26,3 +26,18 @@ $stamp = (Get-Date).ToString('yyyy-MM-dd')
 & git push origin main
 if ($LASTEXITCODE -ne 0) { throw 'git push failed' }
 Write-Output 'pushed'
+
+# Сброс кэша jsDelivr: панель на роутере качает списки через cdn.jsdelivr.net, а кэш ветки
+# не знает о новом пуше и держит старую копию до нескольких часов. Сбрасываем только
+# изменившиеся файлы — этого достаточно, и это вежливо к сервису.
+$remote = ((& git remote get-url origin) -replace '^git@github\.com:', '' -replace '\.git$', '').Trim()
+$changed = @(& git show --pretty=format: --name-only HEAD) | Where-Object { $_ -match '\.(lst|json)$' }
+if ($changed.Count -eq 0) { Write-Output 'purge: изменившихся списков нет' }
+foreach ($f in $changed) {
+  try {
+    $r = Invoke-WebRequest -Uri "https://purge.jsdelivr.net/gh/$remote@main/$f" -UseBasicParsing -TimeoutSec 30
+    Write-Output ("purge {0}: HTTP {1}" -f $f, $r.StatusCode)
+  } catch {
+    Write-Output ("purge {0}: ошибка — {1}" -f $f, $_.Exception.Message)
+  }
+}
