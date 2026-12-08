@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-08_06-34",
-  "generated_at": "2026-12-08T06:34:09+03:00",
+  "version": "2026-12-08_07-14",
+  "generated_at": "2026-12-08T07:14:22+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -40,7 +40,7 @@
       "id": "cloudflare",
       "name_ru": "Cloudflare",
       "file": "cloudflare.lst",
-      "count": 4,
+      "count": 20,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Cloudflare — все диапазоны сервиса, идут через туннель",
