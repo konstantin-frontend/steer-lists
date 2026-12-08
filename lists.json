@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-08_18-45",
-  "generated_at": "2026-12-08T18:45:16+03:00",
+  "version": "2026-12-08_18-49",
+  "generated_at": "2026-12-08T18:49:34+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -117,7 +117,7 @@
       "id": "googleai",
       "name_ru": "Google AI",
       "file": "googleai.lst",
-      "count": 151,
+      "count": 153,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Google AI — Gemini, AI Studio, NotebookLM, Antigravity, Gemini API — через туннель",
