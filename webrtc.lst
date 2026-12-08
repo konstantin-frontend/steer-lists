@@ -1,0 +1,26 @@
+# name: WebRTC (STUN / TURN / LiveKit)
+# about: голосовые и видеоканалы браузера: STUN/TURN-серверы и медиасерверы LiveKit; домены и подсети в одном списке (subnets)
+# on: yes
+
+stun.l.google.com
+stun1.l.google.com
+stun2.l.google.com
+stun3.l.google.com
+stun4.l.google.com
+stun.services.mozilla.com
+global.stun.twilio.com
+stun.cloudflare.com
+turn.cloudflare.com
+livekit.cloud
+chatgpt.livekit.cloud
+livekit.io
+rtc.livekit.io
+
+141.101.90.1/32
+161.115.161.153/32
+161.115.161.158/32
+162.159.207.0/32
+18.156.18.142/32
+74.125.250.129/32
+8.47.69.7/32
+8.6.112.7/32
