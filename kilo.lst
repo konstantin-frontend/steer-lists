@@ -1,2 +1,7 @@
+# name: kilo
+# about: домены и подсети в одном списке (subnets)
+
 kilo.ai
 kilocode.ai
+
+216.150.1.1/32

@@ -1,6 +1,9 @@
 # name: ModelScope
-# about: Model Providers: ModelScope (API живёт на домене .cn)
+# about: Model Providers: ModelScope (API живёт на домене .cn); домены и подсети в одном списке (subnets)
 # on: no
 
 modelscope.cn
 modelscope.ai
+
+47.236.18.30/32
+47.254.151.219/32

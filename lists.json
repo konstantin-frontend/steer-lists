@@ -1,30 +1,16 @@
 {
-  "version": "2026-12-08_06-04",
-  "generated_at": "2026-12-08T06:04:34+03:00",
+  "version": "2026-12-08_06-11",
+  "generated_at": "2026-12-08T06:11:59+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
       "id": "alicdn",
       "name_ru": "Alicdn",
       "file": "alicdn.lst",
-      "count": 1,
+      "count": 2,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Aliexpress CDN",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "alicdn-ip"
-      ]
-    },
-    {
-      "id": "alicdn-ip",
-      "name_ru": "Alicdn (IP)",
-      "file": "alicdn.ips.lst",
-      "count": 2,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Aliexpress CDN — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -32,24 +18,10 @@
       "id": "amd",
       "name_ru": "AMD",
       "file": "amd.lst",
-      "count": 1,
+      "count": 4,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: AMD (китайский домен)",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "amd-ip"
-      ]
-    },
-    {
-      "id": "amd-ip",
-      "name_ru": "AMD (IP)",
-      "file": "amd.ips.lst",
-      "count": 4,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Model Providers: AMD (китайский домен) — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -68,24 +40,10 @@
       "id": "cloudflare",
       "name_ru": "Cloudflare",
       "file": "cloudflare.lst",
-      "count": 1,
+      "count": 4,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Cloudflare — все диапазоны сервиса, идут через туннель",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "cloudflare-ip"
-      ]
-    },
-    {
-      "id": "cloudflare-ip",
-      "name_ru": "Cloudflare (IP)",
-      "file": "cloudflare.ips.lst",
-      "count": 19,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Cloudflare — все диапазоны сервиса, идут через туннель — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -93,24 +51,10 @@
       "id": "coarena",
       "name_ru": "Coarena",
       "file": "coarena.lst",
-      "count": 1,
+      "count": 6,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: Coarena",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "coarena-ip"
-      ]
-    },
-    {
-      "id": "coarena-ip",
-      "name_ru": "Coarena (IP)",
-      "file": "coarena.ips.lst",
-      "count": 8,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Model Providers: Coarena — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -140,24 +84,10 @@
       "id": "deepai",
       "name_ru": "DeepAI",
       "file": "deepai.lst",
-      "count": 2,
+      "count": 19,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: DeepAI",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "deepai-ip"
-      ]
-    },
-    {
-      "id": "deepai-ip",
-      "name_ru": "DeepAI (IP)",
-      "file": "deepai.ips.lst",
-      "count": 13,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Model Providers: DeepAI — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -165,7 +95,7 @@
       "id": "fireworks",
       "name_ru": "Fireworks AI",
       "file": "fireworks.lst",
-      "count": 10,
+      "count": 14,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Инференс-платформа Fireworks (Google Cloud)",
@@ -176,24 +106,10 @@
       "id": "github",
       "name_ru": "GitHub",
       "file": "github.lst",
-      "count": 2,
+      "count": 4,
       "default_on": false,
       "kind": "domains",
       "description_ru": "Сайт, raw-файлы и API — часть расширений тянет их отсюда",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "github-ip"
-      ]
-    },
-    {
-      "id": "github-ip",
-      "name_ru": "GitHub (IP)",
-      "file": "github.ips.lst",
-      "count": 2,
-      "default_on": false,
-      "kind": "subnets",
-      "description_ru": "Сайт, raw-файлы и API — часть расширений тянет их отсюда — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -201,24 +117,10 @@
       "id": "googleai",
       "name_ru": "Google AI",
       "file": "googleai.lst",
-      "count": 37,
+      "count": 137,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Google AI — Gemini, AI Studio, NotebookLM, Antigravity, Gemini API — через туннель",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "googleai-ip"
-      ]
-    },
-    {
-      "id": "googleai-ip",
-      "name_ru": "Google AI (IP)",
-      "file": "googleai.ips.lst",
-      "count": 100,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Google AI — Gemini, AI Studio, NotebookLM, Antigravity, Gemini API — через туннель — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -226,24 +128,10 @@
       "id": "googleweb",
       "name_ru": "Google Web",
       "file": "googleweb.lst",
-      "count": 15,
+      "count": 88,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Поиск Google и его подресурсы — через туннель",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "googleweb-ip"
-      ]
-    },
-    {
-      "id": "googleweb-ip",
-      "name_ru": "Google Web (IP)",
-      "file": "googleweb.ips.lst",
-      "count": 64,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Поиск Google и его подресурсы — через туннель — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -251,24 +139,10 @@
       "id": "googleads",
       "name_ru": "Googleads",
       "file": "googleads.lst",
-      "count": 1,
+      "count": 2,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Google Ads Doubleclick",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "googleads-ip"
-      ]
-    },
-    {
-      "id": "googleads-ip",
-      "name_ru": "Googleads (IP)",
-      "file": "googleads.ips.lst",
-      "count": 9,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Google Ads Doubleclick — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -276,24 +150,10 @@
       "id": "huawei",
       "name_ru": "Huawei",
       "file": "huawei.lst",
-      "count": 5,
+      "count": 18,
       "default_on": true,
       "kind": "domains",
       "description_ru": "HUAWEI PC Manager — серверы обновлений, справки и загрузки драйверов — через туннель",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "huawei-ip"
-      ]
-    },
-    {
-      "id": "huawei-ip",
-      "name_ru": "Huawei (IP)",
-      "file": "huawei.ips.lst",
-      "count": 11,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "HUAWEI PC Manager — серверы обновлений, справки и загрузки драйверов — через туннель — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -312,24 +172,10 @@
       "id": "kilo",
       "name_ru": "Kilo",
       "file": "kilo.lst",
-      "count": 2,
+      "count": 3,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: Kilo Code / Kilo Gateway",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "kilo-ip"
-      ]
-    },
-    {
-      "id": "kilo-ip",
-      "name_ru": "Kilo (IP)",
-      "file": "kilo.ips.lst",
-      "count": 1,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Model Providers: Kilo Code / Kilo Gateway — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -348,24 +194,10 @@
       "id": "modelscope",
       "name_ru": "ModelScope",
       "file": "modelscope.lst",
-      "count": 2,
+      "count": 4,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: ModelScope (API живёт на домене .cn)",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "modelscope-ip"
-      ]
-    },
-    {
-      "id": "modelscope-ip",
-      "name_ru": "ModelScope (IP)",
-      "file": "modelscope.ips.lst",
-      "count": 2,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Model Providers: ModelScope (API живёт на домене .cn) — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -384,24 +216,10 @@
       "id": "nousresearch",
       "name_ru": "NousResearch",
       "file": "nousresearch.lst",
-      "count": 1,
+      "count": 4,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: NousResearch",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "nousresearch-ip"
-      ]
-    },
-    {
-      "id": "nousresearch-ip",
-      "name_ru": "NousResearch (IP)",
-      "file": "nousresearch.ips.lst",
-      "count": 4,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Model Providers: NousResearch — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -409,24 +227,10 @@
       "id": "numes",
       "name_ru": "Numes",
       "file": "numes.lst",
-      "count": 1,
+      "count": 4,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: Numes",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "numes-ip"
-      ]
-    },
-    {
-      "id": "numes-ip",
-      "name_ru": "Numes (IP)",
-      "file": "numes.ips.lst",
-      "count": 4,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Model Providers: Numes — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -434,24 +238,10 @@
       "id": "nvidia",
       "name_ru": "NVIDIA",
       "file": "nvidia.lst",
-      "count": 7,
+      "count": 47,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: NVIDIA Build / NIM / NVCF",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "nvidia-ip"
-      ]
-    },
-    {
-      "id": "nvidia-ip",
-      "name_ru": "NVIDIA (IP)",
-      "file": "nvidia.ips.lst",
-      "count": 31,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Model Providers: NVIDIA Build / NIM / NVCF — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -459,24 +249,10 @@
       "id": "openai",
       "name_ru": "OpenAI",
       "file": "openai.lst",
-      "count": 15,
+      "count": 33,
       "default_on": true,
       "kind": "domains",
       "description_ru": "OpenAI — API, веб и ChatGPT — через туннель",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "openai-ip"
-      ]
-    },
-    {
-      "id": "openai-ip",
-      "name_ru": "OpenAI (IP)",
-      "file": "openai.ips.lst",
-      "count": 15,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "OpenAI — API, веб и ChatGPT — через туннель — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -484,24 +260,10 @@
       "id": "openrouter",
       "name_ru": "OpenRouter",
       "file": "openrouter.lst",
-      "count": 1,
+      "count": 4,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: OpenRouter",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "openrouter-ip"
-      ]
-    },
-    {
-      "id": "openrouter-ip",
-      "name_ru": "OpenRouter (IP)",
-      "file": "openrouter.ips.lst",
-      "count": 4,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Model Providers: OpenRouter — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -509,24 +271,10 @@
       "id": "proton",
       "name_ru": "Proton",
       "file": "proton.lst",
-      "count": 15,
+      "count": 42,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Proton — почта, VPN, календарь, SimpleLogin, Standard Notes — через туннель",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "proton-ip"
-      ]
-    },
-    {
-      "id": "proton-ip",
-      "name_ru": "Proton (IP)",
-      "file": "proton.ips.lst",
-      "count": 20,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Proton — почта, VPN, календарь, SimpleLogin, Standard Notes — через туннель — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -534,24 +282,10 @@
       "id": "pypi",
       "name_ru": "PyPI",
       "file": "pypi.lst",
-      "count": 2,
+      "count": 7,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Python Package Index и хостинг файлов",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "pypi-ip"
-      ]
-    },
-    {
-      "id": "pypi-ip",
-      "name_ru": "PyPI (IP)",
-      "file": "pypi.ips.lst",
-      "count": 4,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Python Package Index и хостинг файлов — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -592,24 +326,10 @@
       "id": "tokenharbor",
       "name_ru": "Tokenharbor",
       "file": "tokenharbor.lst",
-      "count": 1,
+      "count": 4,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Model Providers: Tokenharbor",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "tokenharbor-ip"
-      ]
-    },
-    {
-      "id": "tokenharbor-ip",
-      "name_ru": "Tokenharbor (IP)",
-      "file": "tokenharbor.ips.lst",
-      "count": 5,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Model Providers: Tokenharbor — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -639,24 +359,10 @@
       "id": "vscode",
       "name_ru": "VS Code",
       "file": "vscode.lst",
-      "count": 9,
+      "count": 24,
       "default_on": true,
       "kind": "domains",
       "description_ru": "Сервер Remote-SSH, обновления, маркетплейс и CDN расширений",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "vscode-ip"
-      ]
-    },
-    {
-      "id": "vscode-ip",
-      "name_ru": "VS Code (IP)",
-      "file": "vscode.ips.lst",
-      "count": 12,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "Сервер Remote-SSH, обновления, маркетплейс и CDN расширений — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -664,24 +370,10 @@
       "id": "youtube",
       "name_ru": "YouTube",
       "file": "youtube.lst",
-      "count": 12,
+      "count": 121,
       "default_on": true,
       "kind": "domains",
       "description_ru": "YouTube — видео, плеер, миниатюры, API — через туннель",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists",
-      "same_as_ip": [
-        "youtube-ip"
-      ]
-    },
-    {
-      "id": "youtube-ip",
-      "name_ru": "YouTube (IP)",
-      "file": "youtube.ips.lst",
-      "count": 82,
-      "default_on": true,
-      "kind": "subnets",
-      "description_ru": "YouTube — видео, плеер, миниатюры, API — через туннель — пул адресов, только пополняется",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },

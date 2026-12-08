@@ -1,5 +1,9 @@
 # name: OpenRouter
-# about: Model Providers: OpenRouter
+# about: Model Providers: OpenRouter; домены и подсети в одном списке (subnets)
 # on: no
 
 openrouter.ai
+
+openrouter.ai104.18.2.115/32 104.18.3.115/32 8.47.69.0/32 8.6.112.0/32
+8.47.69.7/32
+8.6.112.7/32
