@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-08_18-54",
-  "generated_at": "2026-12-08T18:54:35+03:00",
+  "version": "2026-12-08_19-06",
+  "generated_at": "2026-12-08T19:06:45+03:00",
   "base_url": "https://raw.githubusercontent.com/konstantin-frontend/steer-lists/main",
   "domain_lists": [
     {
@@ -114,46 +114,13 @@
       "source_name": "Steer Lists"
     },
     {
-      "id": "gmail",
-      "name_ru": "Gmail",
-      "file": "gmail.lst",
-      "count": 22,
+      "id": "google",
+      "name_ru": "Google",
+      "file": "google.lst",
+      "count": 110,
       "default_on": true,
       "kind": "domains",
-      "description_ru": "Gmail: веб и почтовые клиенты (IMAP, SMTP, POP) — через туннель",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists"
-    },
-    {
-      "id": "googleai",
-      "name_ru": "Google AI",
-      "file": "googleai.lst",
-      "count": 154,
-      "default_on": true,
-      "kind": "domains",
-      "description_ru": "Google AI — Gemini, AI Studio, NotebookLM, Antigravity, Gemini API — через туннель",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists"
-    },
-    {
-      "id": "googleweb",
-      "name_ru": "Google Web",
-      "file": "googleweb.lst",
-      "count": 105,
-      "default_on": true,
-      "kind": "domains",
-      "description_ru": "Поиск Google и его подресурсы — через туннель",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists"
-    },
-    {
-      "id": "googleads",
-      "name_ru": "Googleads",
-      "file": "googleads.lst",
-      "count": 22,
-      "default_on": true,
-      "kind": "domains",
-      "description_ru": "Google Ads Doubleclick",
+      "description_ru": "Всё Google: поиск, аккаунт, почта, диск, Play, YouTube, карты, Cloud и CDN",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
@@ -385,17 +352,6 @@
       "default_on": true,
       "kind": "domains",
       "description_ru": "Голосовые и видеоканалы: STUN/TURN и медиасерверы LiveKit",
-      "source": "konstantin-frontend/steer-lists",
-      "source_name": "Steer Lists"
-    },
-    {
-      "id": "youtube",
-      "name_ru": "YouTube",
-      "file": "youtube.lst",
-      "count": 143,
-      "default_on": true,
-      "kind": "domains",
-      "description_ru": "YouTube — видео, плеер, миниатюры, API — через туннель",
       "source": "konstantin-frontend/steer-lists",
       "source_name": "Steer Lists"
     },
