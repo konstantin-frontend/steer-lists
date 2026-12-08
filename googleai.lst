@@ -25,6 +25,7 @@ antigravity.googleapis.com
 antigravity-pa.googleapis.com
 cloudcode-pa.googleapis.com
 daily-cloudcode-pa.googleapis.com
+cloudaicompanion.googleapis.com
 aisandbox-pa.googleapis.com
 accounts.google.com
 myaccount.google.com
@@ -55,6 +56,12 @@ businessaicode.googleapis.com
 142.250.154.95/32
 142.250.180.14/32
 142.250.27.95/32
+142.251.110.100/32
+142.251.110.101/32
+142.251.110.102/32
+142.251.110.113/32
+142.251.110.138/32
+142.251.110.139/32
 142.251.110.95/32
 142.251.127.100/32
 142.251.127.101/32
@@ -128,6 +135,7 @@ businessaicode.googleapis.com
 172.217.17.206/32
 172.217.171.110/32
 172.217.23.234/32
+192.178.170.141/32
 192.178.183.100/32
 192.178.183.101/32
 192.178.183.102/32
@@ -145,3 +153,9 @@ businessaicode.googleapis.com
 216.239.36.21/32
 216.239.38.21/32
 34.111.134.1/32
+74.125.29.100/32
+74.125.29.101/32
+74.125.29.102/32
+74.125.29.113/32
+74.125.29.138/32
+74.125.29.139/32
