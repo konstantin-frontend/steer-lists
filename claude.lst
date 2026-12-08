@@ -1,5 +1,5 @@
 # name: Claude (Anthropic)
-# about: Anthropic Claude: чат, API и рабочие поверхности
+# about: Anthropic Claude: чат, API и рабочие поверхности; домены и подсети в одном списке (subnets)
 # on: no
 
 claude.ai
@@ -14,3 +14,6 @@ support.claude.com
 code.claude.com
 anthropic.com
 www.anthropic.com
+
+160.79.104.10/32
+34.120.108.227/32

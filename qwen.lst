@@ -1,5 +1,5 @@
 # name: Qwen (Alibaba)
-# about: Qwen Chat и DashScope
+# about: Qwen Chat и DashScope; домены и подсети в одном списке (subnets)
 # on: no
 
 qwen.ai
@@ -7,3 +7,16 @@ chat.qwen.ai
 aplus.qwen.ai
 api.qwen.ai
 dashscope.aliyuncs.com
+
+139.95.10.165/32
+139.95.10.252/32
+39.96.198.249/32
+39.96.213.166/32
+8.140.217.18/32
+8.152.159.24/32
+8.209.5.182/32
+8.209.5.254/32
+8.209.6.122/32
+8.209.7.101/32
+8.211.10.45/32
+8.211.36.15/32

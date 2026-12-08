@@ -1,8 +1,13 @@
 # name: Verboo
-# about: Verboo: код-агент и API
+# about: Verboo: код-агент и API; домены и подсети в одном списке (subnets)
 # on: no
 
 verboo.ai
 www.verboo.ai
 code.verboo.ai
 api.verboo.ai
+
+188.114.96.3/32
+188.114.97.3/32
+51.222.105.91/32
+51.222.108.239/32

@@ -1,8 +1,14 @@
 # name: TokenRouter
-# about: TokenRouter: шлюз к моделям
+# about: TokenRouter: шлюз к моделям; домены и подсети в одном списке (subnets)
 # on: no
 
 tokenrouter.com
 www.tokenrouter.com
 api.tokenrouter.com
 tokenrouter-backend-api.tokenrouter.com
+
+104.21.88.24/32
+172.67.150.73/32
+3.232.22.208/32
+32.193.79.92/32
+32.198.216.181/32

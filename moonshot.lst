@@ -1,5 +1,5 @@
 # name: Moonshot (Kimi)
-# about: Kimi и API Moonshot
+# about: Kimi и API Moonshot; домены и подсети в одном списке (subnets)
 # on: no
 
 moonshot.cn
@@ -8,3 +8,8 @@ platform.moonshot.cn
 kimi.com
 www.kimi.com
 kimi.moonshot.cn
+
+103.143.17.156/32
+104.18.20.246/32
+104.18.21.246/32
+8.147.223.37/32

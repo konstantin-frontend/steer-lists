@@ -1,8 +1,15 @@
 # name: Fireworks AI
-# about: Инференс-платформа Fireworks (Google Cloud)
+# about: Инференс-платформа Fireworks (Google Cloud); домены и подсети в одном списке (subnets)
 # on: no
 
 fireworks.ai
 www.fireworks.ai
 api.fireworks.ai
 app.fireworks.ai
+
+35.207.172.84/32
+64.239.109.129/32
+64.239.123.129/32
+66.33.60.66/32
+76.76.21.142/32
+76.76.21.21/32

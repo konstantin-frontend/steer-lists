@@ -1,8 +1,15 @@
 # name: SambaNova
-# about: SambaNova Cloud API (AWS)
+# about: SambaNova Cloud API (AWS); домены и подсети в одном списке (subnets)
 # on: no
 
 sambanova.ai
 www.sambanova.ai
 api.sambanova.ai
 cloud.sambanova.ai
+
+199.60.103.103/32
+199.60.103.226/32
+199.60.103.3/32
+199.60.103.30/32
+3.223.245.77/32
+34.235.97.209/32

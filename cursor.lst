@@ -1,5 +1,5 @@
 # name: Cursor
-# about: Редактор Cursor (Vercel) и его API
+# about: Редактор Cursor (Vercel) и его API; домены и подсети в одном списке (subnets)
 # on: no
 
 cursor.com
@@ -8,3 +8,12 @@ api2.cursor.sh
 cursor.sh
 repo42.cursor.sh
 downloader.cursor.sh
+
+104.18.18.125/32
+104.18.19.125/32
+34.200.87.105/32
+44.213.28.243/32
+66.33.60.34/32
+76.76.21.164/32
+76.76.21.21/32
+98.87.193.55/32
